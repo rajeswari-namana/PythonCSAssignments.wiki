@@ -33,6 +33,15 @@ To implement tic-tac-toe game using classes.
 To implement game of life using numpy libabry.
 
 ### Screenshots:
+#### Without adding animation:
+![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab5/Documentation/gn1.PNG)
+
+![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab5/Documentation/gn2.PNG)
+
+![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab5/Documentation/gn3.PNG)
+
+#### Adding animation:
+
 ![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab5/Documentation/g1.PNG)
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab5/Documentation/g2.PNG)
