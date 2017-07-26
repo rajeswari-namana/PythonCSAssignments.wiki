@@ -23,5 +23,5 @@ Input of the program is one text file. Program is to use the simple approach bel
 #### 1) Techniques followed:
 ![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab7/Documentation/1.PNG)
 
-#### Summary
+#### 2)Summary
 ![](https://raw.githubusercontent.com/rajeswari-namana/PythonCSAssignments/master/Lab7/Documentation/2.PNG)
